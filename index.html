@@ -1,0 +1,879 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f9fc">
+
+<title>ANIMOTION — Explore the Art of Motion</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="ANIMOTION home">
+    <span class="brand-mark"><i></i><i></i><i></i></span>
+    <span>ANIMOTION</span>
+  </a>
+
+  <button class="mobile-menu" id="mobileMenu" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+
+  <nav id="mainNav">
+    <a href="#home" class="nav-link active">Beranda</a>
+    <a href="#explore" class="nav-link">Jelajahi</a>
+    <a href="#studio" class="nav-link">3D Studio</a>
+    <a href="#animation-tools" class="nav-link">Rekomendasi</a>
+    <a href="#project" class="nav-link">Project</a>
+    <a href="#quiz" class="nav-link">Quiz</a>
+  </nav>
+
+  <a class="nav-cta" href="#explore">Mulai Eksplorasi <span>↗</span></a>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="home" class="page-section hero-section">
+
+ <div class="hero-copy">
+  <!-- <p class="eyebrow">
+   <span class="eyebrow-dot"></span>
+   CREATIVE MOTION EXPERIENCE
+  </p> -->
+
+  <h1>Explore the<br><span>Art of Motion.</span></h1>
+
+  <p class="hero-lead">
+   Kenali dunia animasi melalui visual, eksperimen, dan pengalaman interaktif.
+   Dari prinsip dasar 2D hingga eksplorasi ruang 3D.
+  </p>
+
+  <div class="hero-actions">
+   <a class="button primary" href="#explore">Jelajahi materi <span>→</span></a>
+   <a class="text-link" href="#studio">Lihat 3D Studio <span>↗</span></a>
+  </div>
+
+  <!-- <div class="hero-meta">
+   <div><strong>04</strong><span>Modul utama</span></div>
+   <div><strong>2D + 3D</strong><span>Eksplorasi visual</span></div>
+   <div><strong>01</strong><span>Project interaktif</span></div>
+  </div> -->
+ </div>
+
+ <div class="hero-visual">
+  <div class="hero-image-grid">
+
+   <div class="hero-tile tile-large">
+    <img src="img/stevenuniverse.jpeg" alt="Adegan dari film animasi Up">
+    <span>01 / JUMBO</span>
+   </div>
+
+   <div class="hero-tile">
+    <img src="img/3d.jpeg" alt="Adegan animasi 3D dengan karakter mengendarai skuter">
+    <span>02 / LUCA</span>
+   </div>
+
+   <div class="hero-tile">
+    <img src="img/up.jpeg" alt="Visual dari koleksi animasi lokal">
+    <span>03 / UP</span>
+   </div>
+
+  </div>
+
+  <div class="floating-note">
+   <span class="note-icon">✳</span>
+   <div>
+    <b>Learn by exploring</b>
+    <small>Visual-first experience</small>
+   </div>
+  </div>
+
+</section>
+
+
+<!-- EXPLORE MODULES -->
+<section id="explore" class="page-section explore-section">
+
+ <div class="section-heading">
+  <div>
+   <!-- <p class="eyebrow">YOUR CREATIVE JOURNEY</p> -->
+   <h2>Belajar terarah,<br>tetap bebas bereksplorasi.</h2>
+  </div>
+
+  <!-- <p class="section-description">
+   Pilih topik yang ingin kamu kenali. Setiap modul berisi penjelasan,
+   contoh visual, demonstrasi, dan latihan singkat.
+  </p> -->
+ </div>
+
+ <div class="module-grid">
+
+  <a class="module-card module-blue" href="#basics">
+   <div class="module-card-top">
+    <span>01</span><span class="round-arrow">↗</span>
+   </div>
+   <div>
+    <!-- <p class="module-kicker">FOUNDATION</p> -->
+    <h3>Dasar-dasar animasi</h3>
+    <p>Kenali konsep, jenis, prinsip, dan proses animasi.</p>
+    <div class="module-bottom">
+     <!-- <span>4 topik</span> -->
+     <b>Jelajahi →</b>
+    </div>
+   </div>
+  </a>
+
+  <a class="module-card module-mint" href="#two-d">
+   <div class="module-card-top">
+    <span>02</span><span class="round-arrow">↗</span>
+   </div>
+   <div>
+    <!-- <p class="module-kicker">2D WORKSPACE</p> -->
+    <h3>Studio animasi 2D</h3>
+    <p>Frame by frame, motion tweening, shape tweening, dan path.</p>
+    <div class="module-bottom">
+     <!-- <span>5 topik</span> -->
+     <b>Jelajahi →</b>
+    </div>
+   </div>
+  </a>
+
+  <a class="module-card module-lilac" href="#three-d">
+   <div class="module-card-top">
+    <span>03</span><span class="round-arrow">↗</span>
+   </div>
+   <div>
+    <!-- <p class="module-kicker">3D WORKSPACE</p> -->
+    <h3>Studio animasi 3D</h3>
+    <p>Kenali ruang, objek, transformasi, dan keyframe.</p>
+    <div class="module-bottom">
+     <!-- <span>6 topik</span> -->
+     <b>Jelajahi →</b>
+    </div>
+   </div>
+  </a>
+
+  <a class="module-card module-peach" href="#production">
+   <div class="module-card-top">
+    <span>04</span><span class="round-arrow">↗</span>
+   </div>
+   <div>
+    <!-- <p class="module-kicker">PRODUCTION</p> -->
+    <h3>Produksi & visual effects</h3>
+    <p>Modelling, rendering, material, pencahayaan, dan efek.</p>
+    <div class="module-bottom">
+     <!-- <span>3 studio</span> -->
+     <b>Jelajahi →</b>
+    </div>
+   </div>
+  </a>
+
+ </div>
+</section>
+
+
+<!-- MODULE 1 -->
+<section id="basics" class="page-section lesson-section">
+
+ <div class="lesson-layout">
+
+  <aside class="lesson-aside">
+   <!-- <p class="eyebrow">MODULE 01</p> -->
+   <h2>Dasar-dasar<br>animasi</h2>
+   <!-- <p>Fondasi untuk memahami bagaimana gambar dan objek menciptakan ilusi gerak.</p> -->
+
+   <div class="lesson-nav">
+    <a class="selected" href="#basics">01 <span>Pengertian animasi</span></a>
+    <a href="#two-d">02 <span>Animasi 2D</span></a>
+    <a href="#three-d">03 <span>Animasi 3D</span></a>
+    <a href="#production">04 <span>Produksi animasi</span></a>
+   </div>
+  </aside>
+
+  <div class="lesson-content">
+   <!-- <div class="content-label">01.01 / INTRODUCTION</div> -->
+
+   <h2>Apa sebenarnya animasi itu?</h2>
+
+   <p class="large-copy">
+    Animasi adalah teknik menciptakan ilusi gerak dengan menampilkan
+    rangkaian gambar atau perubahan objek secara berurutan.
+   </p>
+
+   <div class="visual-panel concept-visual">
+    <div class="flip-frame"><div class="mini-ball"></div></div>
+    <div class="flip-frame"><div class="mini-ball ball-two"></div></div>
+    <div class="flip-frame"><div class="mini-ball ball-three"></div></div>
+    <div class="flip-frame"><div class="mini-ball ball-four"></div></div>
+    <div class="visual-caption">
+     Rangkaian frame yang ditampilkan berurutan membentuk gerakan.
+    </div>
+   </div>
+
+   <div class="info-grid">
+
+    <article class="info-card">
+     <span class="card-index">A</span>
+     <h3>Frame</h3>
+     <p>Frame adalah satu gambar atau keadaan pada titik waktu tertentu dalam animasi.</p>
+    </article>
+
+    <article class="info-card">
+     <span class="card-index">B</span>
+     <h3>Timing</h3>
+     <p>Timing mengatur durasi gerakan. Perubahan timing dapat membuat gerakan terasa cepat, lambat, berat, atau ringan.</p>
+    </article>
+
+    <article class="info-card">
+     <span class="card-index">C</span>
+     <h3>Spacing</h3>
+     <p>Spacing adalah jarak perubahan posisi antar-frame yang memengaruhi akselerasi gerakan.</p>
+    </article>
+
+   </div>
+
+   <div class="note-box">
+    <b>Kenapa animasi digunakan?</b>
+    <p>Animasi membantu menjelaskan konsep dalam pendidikan, menghibur lewat film dan gim, menyampaikan pesan dalam komunikasi, menarik perhatian dalam periklanan, serta mendukung industri kreatif.</p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+
+<!-- MODULE 2 -->
+<section id="two-d" class="page-section lesson-section soft-section">
+
+ <div class="section-heading">
+  <div>
+   <!-- <p class="eyebrow">MODULE 02 / 2D ANIMATION</p> -->
+   <h2>Hidupkan gambar<br>dua dimensi.</h2>
+  </div>
+  <!-- <p class="section-description">
+   Pelajari teknik animasi 2D melalui contoh yang bergerak otomatis.
+   Pilih topik untuk melihat penjelasan dan demonstrasi.
+  </p> -->
+ </div>
+
+ <div class="topic-layout">
+
+  <div class="topic-list" id="twoDTopics">
+
+   <button class="topic-item active" data-topic="frame">
+    <span>01</span>
+    <span><b>Frame by Frame</b>
+      <!-- <small>Menggambar gerakan per frame</small> -->
+    </span>
+    <i>↗</i>
+   </button>
+
+   <button class="topic-item" data-topic="motion">
+    <span>02</span>
+    <span><b>Motion Tweening</b>
+      <!-- <small>Perubahan posisi antar-keyframe</small> -->
+    </span>
+    <i>↗</i>
+   </button>
+
+   <button class="topic-item" data-topic="shape">
+    <span>03</span>
+    <span><b>Shape Tweening</b>
+      <!-- <small>Transformasi bentuk objek</small> -->
+    </span>
+    <i>↗</i>
+   </button>
+
+   <button class="topic-item" data-topic="path">
+    <span>04</span>
+    <span><b>Path Animation</b>
+      <!-- <small>Gerak mengikuti lintasan</small> -->
+    </span>
+    <i>↗</i>
+   </button>
+
+   <button class="topic-item" data-topic="cell">
+    <span>05</span>
+    <span><b>Cell Animation</b>
+      <!-- <small>Ilustrasi pada layer terpisah</small> -->
+    </span>
+    <i>↗</i>
+   </button>
+
+  </div>
+
+  <div class="topic-detail">
+
+   <div class="topic-detail-head">
+    <div>
+     <!-- <p class="eyebrow" id="twoDTag">TECHNIQUE 01</p> -->
+     <h3 id="twoDTitle">Frame by Frame Animation</h3>
+    </div>
+    <!-- <span class="live-pill"><i></i> LIVE DEMO</span> -->
+   </div>
+
+   <p id="twoDText">
+    Setiap frame memiliki gambar yang sedikit berbeda. Ketika ditampilkan
+    secara berurutan, perubahan tersebut terlihat sebagai gerakan.
+   </p>
+
+   <div class="demo-canvas-wrap">
+    <canvas id="twoDCanvas" width="760" height="330" aria-label="Demonstrasi animasi 2D"></canvas>
+   </div>
+
+   <div class="demo-footer">
+    <span id="twoDHint">Perhatikan perubahan posisi dan bentuk objek pada setiap frame.</span>
+    <!-- <span class="auto-label">AUTO MOTION ↻</span> -->
+   </div>
+
+   <div class="practice-box">
+    <div>
+     <b>Quick check</b>
+     <p id="twoDQuestion">Apa yang membuat rangkaian gambar terlihat bergerak?</p>
+    </div>
+
+    <div class="practice-answer" id="twoDAnswers">
+     <button data-correct="false">Satu gambar diam</button>
+     <button data-correct="true">Perubahan gambar berurutan</button>
+     <button data-correct="false">Ukuran layar</button>
+    </div>
+
+    <p class="feedback" id="twoDFeedback" aria-live="polite"></p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+
+<!-- MODULE 3 -->
+<section id="three-d" class="page-section lesson-section">
+
+ <div class="section-heading">
+  <div>
+   <!-- <p class="eyebrow">MODULE 03 / 3D ANIMATION</p> -->
+   <h2>Bangun dunia<br>tiga dimensi.</h2>
+  </div>
+
+  <!-- <p class="section-description">
+   Objek 3D memiliki panjang, lebar, dan kedalaman.
+   Kenali ruang 3D melalui model dan eksperimen langsung.
+  </p> -->
+ </div>
+
+ <div class="three-column">
+
+  <div class="concept-card">
+   <div class="axis-illustration">
+    <span class="axis-x">X</span>
+    <span class="axis-y">Y</span>
+    <span class="axis-z">Z</span>
+    <div class="axis-cube"></div>
+   </div>
+   <h3>Koordinat XYZ</h3>
+   <p>X menunjukkan kiri-kanan, Y menunjukkan atas-bawah, dan Z menunjukkan kedalaman.</p>
+  </div>
+
+  <div class="concept-card">
+   <div class="primitive-illustration">
+    <span class="prim-sphere"></span>
+    <span class="prim-cube"></span>
+    <span class="prim-cylinder"></span>
+   </div>
+   <h3>Primitive Objects</h3>
+   <p>Bentuk dasar seperti cube, sphere, cylinder, dan cone menjadi awal proses modelling.</p>
+  </div>
+
+  <div class="concept-card">
+   <div class="transform-illustration">
+    <span>↔</span>
+    <span>⟳</span>
+    <span>⤢</span>
+   </div>
+   <h3>Transformasi</h3>
+   <p>Move, rotation, dan scale mengubah posisi, orientasi, serta ukuran objek.</p>
+  </div>
+
+ </div>
+
+ <div class="viewport-card">
+
+  <div class="viewport-heading">
+   <div>
+    <!-- <p class="eyebrow">INTERACTIVE VIEWPORT</p> -->
+    <h3>Explore a 3D object</h3>
+   </div>
+   <!-- <span class="live-pill"><i></i> REAL-TIME 3D</span> -->
+  </div>
+
+  <div class="viewport" id="learningViewport">
+   <div class="viewport-overlay">Drag untuk memutar · Scroll untuk zoom</div>
+  </div>
+
+  <div class="viewport-controls">
+
+   <div class="object-buttons">
+    <button class="active" data-primitive="box">Cube</button>
+    <button data-primitive="sphere">Sphere</button>
+    <button data-primitive="cylinder">Cylinder</button>
+    <button data-primitive="cone">Cone</button>
+   </div>
+
+   <div class="transform-controls">
+    <label>Scale <input id="learnScale" type="range" min=".5" max="1.8" step=".1" value="1"></label>
+    <label>Rotate <input id="learnRotate" type="range" min="0" max="360" value="35"></label>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+
+<!-- 3D STUDIO -->
+<section id="studio" class="page-section studio-section soft-section">
+
+ <div class="section-heading">
+  <div>
+   <!-- <p class="eyebrow">ANIMOTION WORKSPACE</p> -->
+   <h2>One space.<br>Endless possibilities.</h2>
+  </div>
+
+  <!-- <p class="section-description">
+   Eksplorasi karakter dan objek 3D dalam viewport interaktif.
+   Putar kamera, pilih bentuk, dan amati perubahan secara langsung.
+  </p> -->
+ </div>
+
+ <div class="studio-grid">
+
+  <!-- CHARACTER STUDIO -->
+  <article class="studio-card character-card">
+
+   <div class="studio-card-head">
+    <div>
+     <!-- <p class="eyebrow">CHARACTER STUDIO</p> -->
+     <h3>Human motion</h3>
+    </div>
+    <!-- <span class="live-pill"><i></i> 3D MODEL</span> -->
+   </div>
+
+   <div class="character-viewport" id="characterViewport">
+    <div class="model-status" id="characterStatus">Menyiapkan model 3D…</div>
+    <div class="viewport-overlay">Drag untuk melihat karakter dari berbagai sudut</div>
+   </div>
+
+   <div class="studio-card-foot">
+    <div>
+     <b>Human character</b>
+     <small>Model 3D · Idle / Walk cycle</small>
+    </div>
+
+    <div class="segmented">
+     <button class="active" data-human-motion="idle">Idle</button>
+     <button data-human-motion="walk">Walk</button>
+    </div>
+   </div>
+
+  </article>
+
+
+  <!-- MODELLING LAB -->
+  <article class="studio-card">
+
+   <div class="studio-card-head">
+    <div>
+     <!-- <p class="eyebrow">MODELLING LAB</p> -->
+     <h3>Shape & transform</h3>
+    </div>
+    <!-- <span class="live-pill"><i></i> INTERACTIVE</span> -->
+   </div>
+
+   <div class="model-viewport" id="modelViewport">
+    <div class="viewport-overlay">Drag untuk memutar objek</div>
+   </div>
+
+   <div class="object-buttons lab-object-buttons">
+    <button class="active" data-lab-object="box">Cube</button>
+    <button data-lab-object="sphere">Sphere</button>
+    <button data-lab-object="cylinder">Cylinder</button>
+    <button data-lab-object="cone">Cone</button>
+   </div>
+
+   <div class="lab-sliders">
+    <label>Move Y <input id="labMove" type="range" min="-1" max="1.5" step=".1" value="0"></label>
+    <label>Rotation <input id="labRotation" type="range" min="0" max="360" value="25"></label>
+    <label>Scale <input id="labScale" type="range" min=".4" max="1.8" step=".1" value="1"></label>
+   </div>
+
+   <div class="studio-card-foot">
+    <div>
+     <b>Transform controls</b>
+     
+    </div>
+    <button class="icon-button" id="resetLab" title="Reset object">↺</button>
+   </div>
+
+  </article>
+
+ </div>
+</section>
+
+
+<!-- PRODUCTION -->
+<section id="production" class="page-section production-section">
+
+ <div class="section-heading">
+  <div>
+   <!-- <p class="eyebrow">MODULE 04 / PRODUCTION</p> -->
+   <h2>From object<br>to final visual.</h2>
+  </div>
+
+  <!-- <p class="section-description">
+   Kenali proses produksi 3D melalui tiga studio mini.
+   Setiap kontrol mengubah tampilan viewport secara langsung.
+  </p> -->
+ </div>
+
+ <div class="production-tabs">
+  <button class="active" data-production="model">01 Modelling</button>
+  <button data-production="render">02 Rendering</button>
+  <button data-production="effects">03 Special Effects</button>
+ </div>
+
+ <div class="production-workspace">
+
+  <div class="production-view">
+
+   <div class="production-view-head">
+    <div>
+     <span class="eyebrow" id="prodEyebrow">MODELLING WORKSPACE</span>
+     <h3 id="prodTitle">Build your object</h3>
+    </div>
+   
+   </div>
+
+   <div class="production-viewport" id="productionViewport">
+    <div class="viewport-overlay">Viewport 3D interaktif</div>
+   </div>
+
+   <div class="render-actions">
+    <button class="button primary" id="captureRender">Capture preview ↗</button>
+    <span id="captureStatus">Preview dapat disimpan sebagai PNG.</span>
+   </div>
+
+  </div>
+
+  <aside class="production-controls" id="productionControls">
+
+   <div class="control-group">
+    <h4>Object</h4>
+    <div class="object-buttons">
+     <button class="active" data-prod-object="box">Cube</button>
+     <button data-prod-object="sphere">Sphere</button>
+     <button data-prod-object="torus">Torus</button>
+    </div>
+   </div>
+
+   <div class="control-group">
+    <h4>Geometry</h4>
+    <label>Detail <output id="detailOut">32</output>
+     <input id="detailControl" type="range" min="8" max="64" step="4" value="32">
+    </label>
+    <label>Scale <output id="prodScaleOut">1.0</output>
+     <input id="prodScale" type="range" min=".5" max="1.8" step=".1" value="1">
+    </label>
+   </div>
+
+   <div class="control-group">
+    <h4>Material & light</h4>
+    <label>Material color
+     <input id="materialColor" type="color" value="#7898df">
+    </label>
+    <label>Metalness <output id="metalOut">20%</output>
+     <input id="metalControl" type="range" min="0" max="100" value="20">
+    </label>
+    <label>Light intensity <output id="lightOut">1.5</output>
+     <input id="lightControl" type="range" min=".5" max="3" step=".1" value="1.5">
+    </label>
+   </div>
+
+   <div class="control-group effect-controls">
+    <h4>Special effects</h4>
+    <label class="check-control"><input id="glowEffect" type="checkbox"> Glow / emissive</label>
+    <label class="check-control"><input id="wireEffect" type="checkbox"> Wireframe</label>
+    <label class="check-control"><input id="fogEffect" type="checkbox"> Atmospheric fog</label>
+    <label class="check-control"><input id="particleEffect" type="checkbox"> Particle field</label>
+   </div>
+
+  </aside>
+ </div>
+
+ <div class="production-explain" id="productionExplain">
+  <b>Modelling</b>
+  <p>Modelling adalah proses membentuk objek tiga dimensi menggunakan geometri, vertex, edge, dan face. Mulai dari bentuk dasar, lalu atur detail dan proporsinya.</p>
+ </div>
+
+</section>
+
+
+<!-- ANIMATION TOOLS -->
+<section id="animation-tools" class="page-section tools-section">
+ <div class="section-heading tools-heading">
+  <div>
+   <h2>Tools Animasi yang Direkomendasikan</h2>
+  </div>
+  <div class="tools-carousel-controls" role="group" aria-label="Kontrol carousel tools">
+   <span class="tools-counter" id="toolsCounter" aria-live="off">01 / 09</span>
+   <button class="icon-button" id="toolsPause" type="button" aria-label="Jeda carousel otomatis" aria-pressed="false">Ⅱ</button>
+   <button class="icon-button" id="toolsPrevious" type="button" aria-label="Software sebelumnya">←</button>
+   <button class="icon-button" id="toolsNext" type="button" aria-label="Software berikutnya">→</button>
+  </div>
+ </div>
+
+ <div class="tools-carousel" id="toolsCarousel" role="region" aria-roledescription="carousel" aria-label="Rekomendasi software animasi">
+ <div class="tools-grid" id="toolsTrack" tabindex="0" aria-label="Daftar software animasi">
+  <article class="tool-card">
+   <div class="tool-card-top">
+    <div class="tool-logo-shell">
+     <img class="tool-logo" src="https://cdn.simpleicons.org/blender" alt="Logo Blender" loading="lazy" decoding="async">
+    </div>
+    <span class="tool-category">3D Modeling & Animation</span>
+   </div>
+   <h3>Blender</h3>
+   <p>Perangkat 3D gratis untuk modeling, animasi, rendering, dan visual effects.</p>
+   <a class="tool-link" href="https://www.blender.org/" target="_blank" rel="noopener noreferrer">Official Website <span aria-hidden="true">↗</span></a>
+  </article>
+
+  <article class="tool-card">
+   <div class="tool-card-top">
+    <div class="tool-logo-shell">
+     <img class="tool-logo" src="https://cdn.simpleicons.org/autodeskmaya" alt="Logo Autodesk Maya" loading="lazy" decoding="async">
+    </div>
+    <span class="tool-category">3D Animation & VFX</span>
+   </div>
+   <h3>Autodesk Maya</h3>
+   <p>Software 3D profesional untuk karakter, efek visual, dan produksi film atau gim.</p>
+   <a class="tool-link" href="https://www.autodesk.com/products/maya/overview" target="_blank" rel="noopener noreferrer">Official Website <span aria-hidden="true">↗</span></a>
+  </article>
+
+  <article class="tool-card">
+   <div class="tool-card-top">
+    <div class="tool-logo-shell">
+     <img class="tool-logo" src="https://www.adobe.com/content/dam/cc/icons/animate.svg" alt="Logo Adobe Animate" loading="lazy" decoding="async">
+    </div>
+    <span class="tool-category">2D Animation</span>
+   </div>
+   <h3>Adobe Animate</h3>
+   <p>Buat animasi 2D, kartun, dan konten interaktif dengan alur kerja berbasis frame dan tween.</p>
+   <a class="tool-link" href="https://www.adobe.com/products/animate.html" target="_blank" rel="noopener noreferrer">Official Website <span aria-hidden="true">↗</span></a>
+  </article>
+
+  <article class="tool-card">
+   <div class="tool-card-top">
+    <div class="tool-logo-shell tool-logo-shell-dark">
+     <img class="tool-logo tool-logo-wide" src="https://cdn3.toonboom.com/wp-content/uploads/2025/05/01101209/logo-TB.svg" alt="Logo Toon Boom" loading="lazy" decoding="async">
+    </div>
+    <span class="tool-category">2D Animation Production</span>
+   </div>
+   <h3>Toon Boom Harmony</h3>
+   <p>Alat produksi animasi 2D untuk menggambar, rigging, dan menyusun adegan secara profesional.</p>
+   <a class="tool-link" href="https://www.toonboom.com/products/harmony" target="_blank" rel="noopener noreferrer">Official Website <span aria-hidden="true">↗</span></a>
+  </article>
+
+  <article class="tool-card">
+   <div class="tool-card-top">
+    <div class="tool-logo-shell">
+     <img class="tool-logo" src="https://cdn.simpleicons.org/cinema4d" alt="Logo Cinema 4D" loading="lazy" decoding="async">
+    </div>
+    <span class="tool-category">3D Motion Design</span>
+   </div>
+   <h3>Cinema 4D</h3>
+   <p>Software 3D untuk motion graphics, modeling, animasi, dan visualisasi.</p>
+   <a class="tool-link" href="https://www.maxon.net/en/cinema-4d" target="_blank" rel="noopener noreferrer">Official Website <span aria-hidden="true">↗</span></a>
+  </article>
+
+  <article class="tool-card">
+   <div class="tool-card-top">
+    <div class="tool-logo-shell">
+     <img class="tool-logo" src="https://cdn.simpleicons.org/krita" alt="Logo Krita" loading="lazy" decoding="async">
+    </div>
+    <span class="tool-category">2D Drawing & Animation</span>
+   </div>
+   <h3>Krita</h3>
+   <p>Aplikasi melukis digital dengan fitur animasi frame-by-frame untuk ilustrasi dan animasi 2D.</p>
+   <a class="tool-link" href="https://krita.org/en/" target="_blank" rel="noopener noreferrer">Official Website <span aria-hidden="true">↗</span></a>
+  </article>
+
+  <article class="tool-card">
+   <div class="tool-card-top">
+    <div class="tool-logo-shell">
+     <img class="tool-logo" src="https://www.canva.com/favicon.ico" alt="Logo Canva" loading="lazy" decoding="async">
+    </div>
+    <span class="tool-category">Desain & Animasi</span>
+   </div>
+   <h3>Canva</h3>
+   <p>Buat animasi, video, dan konten visual dengan template serta editor yang mudah digunakan.</p>
+   <a class="tool-link" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Official Website <span aria-hidden="true">↗</span></a>
+  </article>
+
+  <article class="tool-card">
+   <div class="tool-card-top">
+    <div class="tool-logo-shell">
+     <img class="tool-logo" src="https://alightmotion.com/favicon/light/favicon-96x96.png" alt="Logo Alight Motion" loading="lazy" decoding="async">
+    </div>
+    <span class="tool-category">Mobile Motion Graphics</span>
+   </div>
+   <h3>Alight Motion</h3>
+   <p>Aplikasi mobile untuk motion graphics dengan keyframe, efek visual, dan compositing.</p>
+   <a class="tool-link" href="https://alightmotion.com/" target="_blank" rel="noopener noreferrer">Official Website <span aria-hidden="true">↗</span></a>
+  </article>
+
+  <article class="tool-card">
+   <div class="tool-card-top">
+    <div class="tool-logo-shell">
+     <img class="tool-logo" src="https://jitter.video/favicon-32x32.png?v=21d28f330028d89e8d5b84bbf64c7c6a" alt="Logo Jitter" loading="lazy" decoding="async">
+    </div>
+    <span class="tool-category">Motion Design & UI</span>
+   </div>
+   <h3>Jitter</h3>
+   <p>Buat motion graphics dan animasi antarmuka langsung di browser dengan alur kerja yang praktis.</p>
+   <a class="tool-link" href="https://jitter.video/" target="_blank" rel="noopener noreferrer">Official Website <span aria-hidden="true">↗</span></a>
+  </article>
+ </div>
+ </div>
+</section>
+
+
+<!-- WATER CYCLE PROJECT -->
+<section id="project" class="page-section project-section soft-section">
+
+ <div class="section-heading">
+  <div>
+   <!-- <p class="eyebrow">FEATURED PROJECT</p> -->
+   <h2>Water Cycle:<br>a moving story.</h2>
+  </div>
+
+  <!-- <p class="section-description">
+   Contoh bagaimana animasi dapat menjelaskan proses alam secara visual dan berurutan.
+  </p> -->
+ </div>
+
+ <div class="water-card">
+
+  <div class="water-scene" id="waterScene">
+   <div class="sun"></div>
+   <div class="cloud cloud-one"></div>
+   <div class="cloud cloud-two"></div>
+   <div class="mountain mountain-back"></div>
+   <div class="mountain mountain-front"></div>
+   <div class="sea"></div>
+   <div class="evaporation-stream" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+   </div>
+   <div class="condensation-drops" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+   </div>
+   <div class="rain-drops" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+   </div>
+
+   <div class="water-label label-evap" data-water-stage="evaporation">EVAPORATION ↑</div>
+   <div class="water-label label-cond" data-water-stage="condensation">CONDENSATION</div>
+   <div class="water-label label-rain" data-water-stage="precipitation">PRECIPITATION ↓</div>
+   <div class="water-label label-collect" data-water-stage="collection">COLLECTION</div>
+  </div>
+
+  <div class="water-info">
+
+   <div class="water-step-count" id="waterStepCount">01 / 04</div>
+   <p class="eyebrow">WATER CYCLE EXPLAINED</p>
+   <h3 id="waterTitle">Evaporation</h3>
+
+   <p id="waterText">
+    Panas matahari menyebabkan air di laut, danau, dan sungai berubah menjadi uap air yang naik ke atmosfer.
+   </p>
+
+   <div class="water-progress">
+    <span id="waterProgress"></span>
+   </div>
+
+   <div class="water-navigation">
+    <button class="icon-button" id="waterPrev" aria-label="Tahap sebelumnya">←</button>
+    <button class="button primary" id="waterNext">Tahap berikutnya →</button>
+   </div>
+
+   <small class="auto-label">AUTO ANIMATION · STEP-BY-STEP EXPLORATION</small>
+
+  </div>
+ </div>
+</section>
+
+
+<!-- QUIZ -->
+<section id="quiz" class="page-section quiz-section">
+
+ <div class="quiz-intro">
+  <!-- <p class="eyebrow">CHECK YOUR UNDERSTANDING</p> -->
+  <h2>How much do<br>you know about motion?</h2>
+  <!-- <p>Uji pemahamanmu tentang konsep animasi 2D dan 3D melalui pertanyaan singkat.</p> -->
+ </div>
+
+ <div class="quiz-card">
+
+  <div class="quiz-top">
+   <span id="quizNumber">QUESTION 01 / 08</span>
+   <span id="quizScore">SCORE 0</span>
+  </div>
+
+  <div class="quiz-progress">
+   <span id="quizBar"></span>
+  </div>
+
+  <h3 id="quizQuestion">Apa yang dimaksud dengan animasi?</h3>
+
+  <div id="quizOptions" class="quiz-options"></div>
+
+  <div class="quiz-bottom">
+   <p id="quizFeedback" aria-live="polite">Pilih jawaban yang paling tepat.</p>
+   <button class="button primary" id="quizNext" disabled>Next question →</button>
+  </div>
+
+ </div>
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+ <a class="brand" href="#home">
+  <span class="brand-mark"><i></i><i></i><i></i></span>
+  <span>ANIMOTION</span>
+ </a>
+
+ <p>Explore the Art of Motion.</p>
+ <span>Interactive Animation Learning Experience · 2026</span>
+</footer>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
