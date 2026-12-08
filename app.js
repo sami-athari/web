@@ -589,24 +589,24 @@ $$("[data-production]").forEach(button => {
 // Water-cycle project
 const waterSteps = [
   {
-    stage: "evaporation",
-    title: "Penguapan",
-    description: "Panas matahari membuat air di laut, sungai, dan danau menguap. Uap air kemudian bergerak naik ke atmosfer."
+    stage: "evapotranspiration",
+    title: "Evaporation & Transpiration",
+    description: "Panas matahari mengubah air di laut, sungai, dan danau menjadi uap air (evaporasi). Tumbuhan juga melepaskan uap air melalui daun (transpirasi)."
   },
   {
     stage: "condensation",
-    title: "Kondensasi",
-    description: "Saat uap air naik dan mendingin, uap berubah menjadi titik-titik air kecil yang berkumpul dan membentuk awan."
+    title: "Condensation",
+    description: "Uap air naik ke atmosfer dan mendingin, lalu berubah menjadi titik-titik air kecil atau kristal es yang membentuk awan."
   },
   {
     stage: "precipitation",
-    title: "Hujan",
-    description: "Titik-titik air di dalam awan bergabung, menjadi lebih besar dan berat, lalu jatuh ke permukaan bumi sebagai hujan."
+    title: "Precipitation",
+    description: "Titik-titik air atau kristal es di awan membesar dan menjadi berat, lalu jatuh kembali ke bumi sebagai hujan, salju, atau hujan es."
   },
   {
-    stage: "collection",
-    title: "Pengumpulan",
-    description: "Air hujan mengalir dan terkumpul kembali di sungai, danau, serta laut. Siklus air kemudian berulang."
+    stage: "runoff-infiltration",
+    title: "Runoff & Infiltration",
+    description: "Air mengalir di permukaan menuju sungai dan laut (aliran permukaan), atau meresap ke tanah (infiltrasi) lalu bergerak lebih dalam menjadi air tanah (perkolasi). Siklus air kembali berulang."
   }
 ];
 let currentWaterStep = 0;

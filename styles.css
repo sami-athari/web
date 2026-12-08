@@ -1574,7 +1574,9 @@ input[type="range"] {
   background: #a5d8e5;
 }
 
-.evaporation-stream,
+.evapotranspiration-vapor,
+.infiltration-drops,
+.runoff-stream,
 .condensation-drops,
 .rain-drops {
   position: absolute;
@@ -1584,14 +1586,14 @@ input[type="range"] {
   transition: opacity .35s ease;
 }
 
-.evaporation-stream {
-  left: 19%;
+.evapotranspiration-vapor {
+  left: 15%;
   bottom: 94px;
-  width: 68px;
+  width: 75%;
   height: 185px;
 }
 
-.evaporation-stream span {
+.evapotranspiration-vapor span {
   position: absolute;
   bottom: 0;
   width: 9px;
@@ -1602,27 +1604,33 @@ input[type="range"] {
   animation: water-vapor-rise 2.3s linear infinite;
 }
 
-.evaporation-stream span:nth-child(1) {
-  left: 15%;
+.evapotranspiration-vapor span:nth-child(1) {
+  left: 10%;
   --drift: -9px;
 }
 
-.evaporation-stream span:nth-child(2) {
-  left: 38%;
+.evapotranspiration-vapor span:nth-child(2) {
+  left: 30%;
   --drift: 12px;
   animation-delay: -.6s;
 }
 
-.evaporation-stream span:nth-child(3) {
-  left: 61%;
+.evapotranspiration-vapor span:nth-child(3) {
+  left: 50%;
   --drift: -5px;
   animation-delay: -1.2s;
 }
 
-.evaporation-stream span:nth-child(4) {
-  left: 82%;
+.evapotranspiration-vapor span:nth-child(4) {
+  left: 70%;
   --drift: 10px;
   animation-delay: -1.8s;
+}
+
+.evapotranspiration-vapor span:nth-child(5) {
+  left: 90%;
+  --drift: -7px;
+  animation-delay: -.9s;
 }
 
 @keyframes water-vapor-rise {
@@ -1636,6 +1644,93 @@ input[type="range"] {
   100% {
     opacity: 0;
     transform: translate(var(--drift), -155px) scale(1.2);
+  }
+}
+
+.infiltration-land {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 72px;
+  overflow: hidden;
+  clip-path: polygon(0 18%, 15% 13%, 30% 16%, 44% 8%, 58% 13%, 73% 10%, 87% 16%, 100% 11%, 100% 100%, 0 100%);
+  background: linear-gradient(#91b177 0 19px, #b88d66 19px, #927052 100%);
+}
+
+.runoff-stream {
+  right: 23%;
+  bottom: 83px;
+  width: 18%;
+  height: 12px;
+  border-bottom: 3px solid #64adc6;
+  border-radius: 0 0 70% 50%;
+  transform: rotate(8deg);
+}
+
+.runoff-stream::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  bottom: -5px;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-right: 7px solid #64adc6;
+}
+
+@keyframes runoff-current {
+  from {
+    opacity: .65;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.infiltration-drops {
+  right: 9%;
+  bottom: 37px;
+  width: 25%;
+  height: 75px;
+}
+
+.infiltration-drops span {
+  position: absolute;
+  top: 0;
+  width: 4px;
+  height: 20px;
+  border-radius: 4px;
+  background: rgba(84, 148, 191, .9);
+  opacity: 0;
+  animation: soil-infiltration 1.4s ease-in infinite;
+}
+
+.infiltration-drops span:nth-child(1) {
+  left: 15%;
+}
+
+.infiltration-drops span:nth-child(2) {
+  left: 50%;
+  animation-delay: -.45s;
+}
+
+.infiltration-drops span:nth-child(3) {
+  left: 85%;
+  animation-delay: -.9s;
+}
+
+@keyframes soil-infiltration {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px) scale(.8);
+  }
+  25% {
+    opacity: .9;
+  }
+  100% {
+    opacity: .15;
+    transform: translateY(48px) scale(.65);
   }
 }
 
@@ -1734,17 +1829,23 @@ input[type="range"] {
   }
 }
 
-.water-scene[data-stage="evaporation"] .evaporation-stream,
+.water-scene[data-stage="evapotranspiration"] .evapotranspiration-vapor,
+.water-scene[data-stage="runoff-infiltration"] .infiltration-drops,
+.water-scene[data-stage="runoff-infiltration"] .runoff-stream,
 .water-scene[data-stage="condensation"] .condensation-drops,
 .water-scene[data-stage="precipitation"] .rain-drops {
   opacity: 1;
+}
+
+.water-scene[data-stage="runoff-infiltration"] .runoff-stream {
+  animation: runoff-current 1.2s ease-in-out infinite alternate;
 }
 
 .water-scene[data-stage="condensation"] .cloud {
   filter: drop-shadow(0 4px 8px rgba(255,255,255,.85));
 }
 
-.water-scene[data-stage="collection"] .sea::before {
+.water-scene[data-stage="runoff-infiltration"] .sea::before {
   animation: water-ripple 1.8s ease-in-out infinite;
 }
 
@@ -1773,9 +1874,14 @@ input[type="range"] {
   box-shadow: 0 3px 12px rgba(40,65,100,.12);
 }
 
-.label-evap {
-  left: 14%;
+.label-evapotranspiration {
+  left: 5%;
   bottom: 120px;
+}
+
+.label-runoff {
+  right: 5%;
+  bottom: 110px;
 }
 
 .label-cond {
@@ -1786,11 +1892,6 @@ input[type="range"] {
 .label-rain {
   right: 7%;
   top: 52%;
-}
-
-.label-collect {
-  left: 40%;
-  bottom: 20px;
 }
 
 .water-info {
@@ -1971,6 +2072,31 @@ footer p,
 footer > span {
   font-size: 10px;
   color: var(--muted);
+}
+
+.footer-credits {
+  display: grid;
+  gap: 6px;
+  max-width: 410px;
+}
+
+.footer-credits strong {
+  font-size: 11px;
+}
+
+.footer-credits ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-credits li {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
 }
 
 @media(max-width: 1050px) {
@@ -2161,6 +2287,32 @@ footer > span {
 
   .water-scene {
     min-height: 320px;
+  }
+
+  .water-label {
+    font-size: 7px;
+    letter-spacing: .6px;
+    padding: 5px 8px;
+  }
+
+  .label-cond {
+    left: 6%;
+    top: 14%;
+  }
+
+  .label-rain {
+    right: 5%;
+    top: 45%;
+  }
+
+  .label-evapotranspiration {
+    left: 4%;
+    bottom: 112px;
+  }
+
+  .label-runoff {
+    right: 5%;
+    bottom: 55px;
   }
 
   .quiz-section {
